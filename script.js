@@ -20,4 +20,15 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
+
+  // Cookie banner
+  const cookieBanner = document.getElementById("cookie-banner");
+  const acceptBtn = document.getElementById("cookie-accept");
+  const declineBtn = document.getElementById("cookie-decline");
+
+  [acceptBtn, declineBtn].forEach((btn) => {
+    btn.addEventListener("click", () => {
+      cookieBanner.classList.add("hidden");
+    });
+  });
 });
